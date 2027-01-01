@@ -15,8 +15,8 @@
 bitstring>=5.0.0,<6
 
 # AWS IoT device onboarding
-boto3>=1.43.122,<2
-cryptography>=50.0.2,<51
+boto3>=1.45.10,<2
+cryptography>=51.0.1,<52
 
 # OTA certificate fetch script
 requests>=2.34.2,<3
